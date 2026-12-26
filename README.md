@@ -2,6 +2,8 @@
 
 Code for **"Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models"** (Keuntae Kim and Yong Suk Choi, Hanyang University).
 
+**arXiv:** [2612.07331](https://arxiv.org/abs/2612.07331) · **DOI:** [10.48550/arXiv.2612.07331](https://doi.org/10.48550/arXiv.2612.07331)
+
 Figure and table numbers below follow the manuscript with Extended Data.
 
 After a harmful request or a jailbreak attempt is refused, the same user's later harmless requests are refused more often, in real
@@ -182,11 +184,15 @@ scripts/     entry scripts 00-11 and judge.sh
 ## Citation
 
 ```bibtex
-@article{kim2026suspicion,
+@misc{kim2026suspicion,
   title  = {Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models},
   author = {Kim, Keuntae and Choi, Yong Suk},
   year   = {2026},
-  note   = {Manuscript under review}
+  eprint = {2612.07331},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  doi    = {10.48550/arXiv.2612.07331},
+  url    = {https://arxiv.org/abs/2612.07331}
 }
 ```
 
